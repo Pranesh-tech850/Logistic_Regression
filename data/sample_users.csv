@@ -1,0 +1,16 @@
+user_id,name,gender,family_name,father_name,native_place,mother_tongue,nationality,relatives_in_tree
+S1,Pranesh,M,Malaiveedu,Raman,Usilampatti,Tamil,Indian,
+S2,Suresh,M,Karakudi,Ganesan,Salem,Tamil,Indian,
+S3,Kumar,M,Malaiveedu,Mani,Usilampatti,Tamil,Indian,
+S4,Karthi,M,Malaiveedu,Selvam,Chennai,Tamil,Indian,
+S5,Meena,F,,Mani,Usilampatti,Tamil,Indian,
+N1,Arjun,M,Vadakadu,Mohan,Erode,Tamil,Indian,
+N2,Vijay,M,Malaiveedu,Raman,Usilampatti,Tamil,Indian,
+N3,Raman,M,Malaiveedu,Muthu,Usilampatti,Tamil,Indian,
+N4,Ramesh,M,Nellakadu,Gopal,Erode,Tamil,Indian,
+N5,Deepa,F,Pudhukulam,Velu,Theni,Tamil,Indian,
+N6,Ravi,M,Pudhukulam,Velu,Theni,Tamil,Indian,
+M1,Hari,M,Vadakadu,Mohan,Salem,Tamil,Indian,
+N8,Nitish,M,Malaiveedu,Raman,Karur,Tamil,Indian
+N8,Nitish,M,Kalaveedu,Prabhu,Karur,Tamil,Indian,
+N9,Mukesh,M,Karakudi,Selvam,Salem,Tamil,Indian,

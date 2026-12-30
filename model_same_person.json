@@ -1,0 +1,27 @@
+{
+  "intercept": 1.4847832106829806,
+  "weights": {
+    "name_close": 4.656996820531564,
+    "name_rarity": 0.8267859110060414,
+    "year_same": 4.196028997088236,
+    "year_near": 1.4728605748412253,
+    "year_far": 0.5673922447656318,
+    "place_same": 2.0844508171214082,
+    "place_different": -1.713372223737853,
+    "father_same": 0.04595313973573681,
+    "father_close": 3.3982286482941597,
+    "father_different": -2.8212322134283694,
+    "father_rarity": 0.7465534465424049,
+    "mother_same": 0.002186091829205989,
+    "mother_close": 1.6817144847576366,
+    "mother_different": -3.902824727898186,
+    "mother_rarity": 0.49571444673560416,
+    "spouse_match": 3.386694177760582,
+    "spouse_miss": -2.764967155434401,
+    "siblings_match": 4.608282534830724,
+    "siblings_miss": -1.2021352441867825,
+    "children_match": 4.564308533336846,
+    "children_miss": -0.7851972650647563,
+    "people_count": -0.8851125546644535
+  }
+}

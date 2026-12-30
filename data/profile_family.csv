@@ -1,0 +1,5 @@
+user	name	relation	birth_year	native_place	through
+Praneshwar	Praneshwar	self	1972	Madurai	
+Praneshwar	Lakshmi	mother	1950	Usilampatti	
+Praneshwar	Selvi	aunt	1948	Usilampatti	Lakshmi
+Praneshwar	Ravi	cousin-brother	1970	Usilampatti	Selvi

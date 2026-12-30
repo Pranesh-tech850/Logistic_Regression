@@ -1,0 +1,17 @@
+{
+  "intercept": 4.769864810003778,
+  "weights": {
+    "family_same": -0.9691052510075725,
+    "family_rarity": 0.6548247395395377,
+    "family_different": -3.9908301758759976,
+    "father_same": 1.5702298315027448,
+    "father_rarity": 0.3012549256851405,
+    "father_different": -0.88826170809052,
+    "place_same": -1.7255963907798144,
+    "place_rarity": 0.677276538803434,
+    "place_different": -1.2040905931928887,
+    "tongue_same": 0.47925362658388493,
+    "tongue_different": -1.629618657258631,
+    "user_count": -0.9733710822487824
+  }
+}
